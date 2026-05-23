@@ -5,5 +5,5 @@ ya que cada modificación queda registrada.
 
 Además, Git facilita el trabajo en equipo porque varias personas pueden 
 trabajar al mismo tiempo en diferentes partes del proyecto sin perder
- información. También permite recuperar versiones anteriores en caso de
- errores o problemas, evitando perder avances importantes
+información. También permite recuperar versiones anteriores en caso de
+errores o problemas, evitando perder avances importantes
