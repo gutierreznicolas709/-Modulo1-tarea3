@@ -1,0 +1,9 @@
+Es una herramienta importante ya que permite guardar y controlar todos 
+los cambios que se realizan en un proyecto de software a lo largo del tiempo.
+Gracias a esto se puede trabajar de manera más organizada y segura, 
+ya que cada modificación queda registrada.
+
+Además, Git facilita el trabajo en equipo porque varias personas pueden 
+trabajar al mismo tiempo en diferentes partes del proyecto sin perder
+ información. También permite recuperar versiones anteriores en caso de
+ errores o problemas, evitando perder avances importantes

@@ -1,0 +1,10 @@
+CONCEPTOS
+
+Repositorio: Es el lugar donde se guarda todo el proyeecto, como los archivos
+cambios y versiones realizadas en el trabajo que se este realizando
+
+Commit: Es como tomar una foto de los cambios que ser vayan realizando en el
+proyectos para saber que se hizo con la ayuda de una breve descripcion
+
+Push: Es el comando utilizado para subir los commits realizados desla la pc
+hacia el repositorio que se encuentra en internet o en la nube 
